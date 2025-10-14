@@ -24,10 +24,11 @@ const Sidebar = () => {
                 console.log(err);
             }
         }
+        fetchCategories()
     }, [])
     return (
         <div>
-     
+
         </div>
     );
 };
